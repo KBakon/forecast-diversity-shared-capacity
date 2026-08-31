@@ -1,0 +1,14 @@
+{
+  "L_externality": "453/125",
+  "L_planner_gap": "1359/250",
+  "L_private_gap": "453/250",
+  "L_private_unit": "453/500",
+  "L_system_cost": "1359/500",
+  "donor_margin": "63839/1000000",
+  "epsilon_bar": "9082510963903/84015010800000000",
+  "epsilon_cell": "28613/604000",
+  "epsilon_gap": "9082510963903/84015010800000000",
+  "minimum_strict_gap": "9082510963903/15455300000000000",
+  "mixed_v_minus_u": "85839/1000000",
+  "receiver_margin": "226839/1000000"
+}

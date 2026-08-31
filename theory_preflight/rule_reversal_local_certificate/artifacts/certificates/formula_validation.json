@@ -1,0 +1,11 @@
+{
+  "unpooled_cc_unit_exact": "529/5940",
+  "unpooled_cc_unit_numeric": "0.08905764385536087",
+  "priority_cc_unit1_exact": "59697/1600000",
+  "priority_cc_unit1_numeric": "0.03731336574250733",
+  "priority_cc_unit2_common_exact": "529/2970",
+  "priority_cc_unit2_numeric": "0.17705782538886708",
+  "priority_cl_unit2_independent_component_exact": "58510870537/285120000000",
+  "priority_cl_unit2_numeric_total": "0.16872679992416714",
+  "tv_uniform_to_triangular": "1/4"
+}

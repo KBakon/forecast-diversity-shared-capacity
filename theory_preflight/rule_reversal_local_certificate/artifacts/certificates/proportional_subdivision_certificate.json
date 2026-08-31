@@ -1,0 +1,18 @@
+{
+  "common_branch": {
+    "method": "exact closed form"
+  },
+  "independent_branch": {
+    "domain": "[-1,1]^2",
+    "validated_steps": 120,
+    "subdivision_type": "uniform tensor grid",
+    "gap_G_CL": {
+      "lower": "0.00010919243812136465",
+      "upper": "0.0010464379657703557"
+    },
+    "gap_G_LL": {
+      "lower": "0.006756459305399646",
+      "upper": "0.007703343687279863"
+    }
+  }
+}

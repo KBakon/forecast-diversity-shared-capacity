@@ -1,0 +1,47 @@
+{
+  "dF_da": {
+    "formula": "(48711*a**2*delta**3 - 195805*a**2*delta**2 + 196438*a**2*delta + 656*a**2 - 194844*a*delta**2*tau + 393532*a*delta*tau + 1312*a*tau + 201594*delta*tau**2 + 656*tau**2)/(100000*(a**2*delta**2 - 4*a**2*delta + 4*a**2 - 4*a*delta*tau + 8*a*tau + 4*tau**2))",
+    "interval_lower": "126086004681233119/21873808492100000000",
+    "interval_upper": "51615454325114047/6909759342700000000"
+  },
+  "dF_ddelta": {
+    "formula": "3*a*(16237*a**2*delta**2 - 64948*a**2*delta + 65698*a**2 - 64948*a*delta*tau + 132896*a*tau + 67198*tau**2)/(100000*(a**2*delta**2 - 4*a**2*delta + 4*a**2 - 4*a*delta*tau + 8*a*tau + 4*tau**2))",
+    "interval_lower": "1534202646607400859/21873808492100000000",
+    "interval_upper": "546961878701703827/6909759342700000000"
+  },
+  "dF_dtau": {
+    "formula": "(-24121*a**2*delta**2 + 87484*a**2*delta - 82984*a**2 + 82984*a*delta*tau - 165968*a*tau - 82984*tau**2)/(100000*(a**2*delta**2 - 4*a**2*delta + 4*a**2 - 4*a*delta*tau + 8*a*tau + 4*tau**2))",
+    "interval_lower": "-4537050480629441/20729278028100000",
+    "interval_upper": "-4299373439408001/21873808492100000"
+  },
+  "dM0_da": {
+    "formula": "delta*(-400*a**2*delta**2 + 1509*a**2*delta - 1418*a**2 + 1600*a*delta*tau - 2836*a*tau - 1782*tau**2)/(800*(a**2*delta**2 - 4*a**2*delta + 4*a**2 - 4*a*delta*tau + 8*a*tau + 4*tau**2))",
+    "interval_lower": "-4402369954807/829171121124000",
+    "interval_upper": "-3408204483603/874952339684000"
+  },
+  "dM0_ddelta": {
+    "formula": "-a*(-2000*a**2*delta**2 + 3545*a**2*delta + 4455*a*delta*tau - 68*a*delta + 136*a + 136*tau - (-a*delta + 2*a + 2*tau)*(4000*a*delta - 3545*a - 4455*tau + 68))/(4000*(-a*delta + 2*a + 2*tau)**2)",
+    "interval_lower": "-31958851779681/414667209842000",
+    "interval_upper": "-29795035807379/437409880562000"
+  },
+  "dM0_dtau": {
+    "formula": "91*a**2*delta*(delta - 4)/(800*(a**2*delta**2 - 4*a**2*delta + 4*a**2 - 4*a*delta*tau + 8*a*tau + 4*tau**2))",
+    "interval_lower": "-91089789791/165834224224800",
+    "interval_upper": "-72530467191/174990467936800"
+  },
+  "dM1_da": {
+    "formula": "(-109043*a**2*delta**3 + 425758*a**2*delta**2 - 415016*a**2*delta - 656*a**2 + 436172*a*delta**2*tau - 830688*a*delta*tau - 1312*a*tau - 465672*delta*tau**2 - 656*tau**2)/(200000*(a**2*delta**2 - 4*a**2*delta + 4*a**2 - 4*a*delta*tau + 8*a*tau + 4*tau**2))",
+    "interval_lower": "-289908981745744633/41458556056200000000",
+    "interval_upper": "-230384567090375747/43747616984200000000"
+  },
+  "dM1_ddelta": {
+    "formula": "a*(-109043*a**2*delta**2 + 436172*a**2*delta - 415672*a**2 + 436172*a*delta*tau - 881344*a*tau - 465672*tau**2)/(200000*(a**2*delta**2 - 4*a**2*delta + 4*a**2 - 4*a*delta*tau + 8*a*tau + 4*tau**2))",
+    "interval_lower": "-3579242749725131053/41458556056200000000",
+    "interval_upper": "-3343822689261981367/43747616984200000000"
+  },
+  "dM1_dtau": {
+    "formula": "(4437*a**2*delta**2 - 16623*a**2*delta + 10373*a**2 - 10373*a*delta*tau + 20746*a*tau + 10373*tau**2)/(25000*(a**2*delta**2 - 4*a**2*delta + 4*a**2 - 4*a*delta*tau + 8*a*tau + 4*tau**2))",
+    "interval_lower": "535997749294297/5468452123025000",
+    "interval_upper": "565998819231977/5182319507025000"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "common_branch": "C_common(s1,s2,m) = (s1+s2)/4 + m/2 + m^2/(4(s1+s2))",
+  "independent_branch": "C_ind(s1,s2,m,gamma) = A(s1,s2,m) + gamma B(s1,s2,m)",
+  "notes": "A and B are implemented exactly in src/proportional_exact.py as the fixed polygon-partition formulas for the local cell."
+}

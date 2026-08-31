@@ -1,0 +1,10 @@
+{
+  "coef_gamma_lower": "861471/100000000",
+  "coef_gamma_upper": "1246769/100000000",
+  "coef_kappa_lower": "1",
+  "coef_kappa_upper": "1",
+  "partial_lambda_cc_lower": "-9766651045313/455339000000000",
+  "partial_lambda_cc_upper": "-194793813247/10166500000000",
+  "partial_lambda_d_lower": "9831591/500000000",
+  "partial_lambda_d_upper": "20957733/1000000000"
+}
